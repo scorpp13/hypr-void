@@ -4,7 +4,6 @@
 	"on-scroll-up": "hyprctl dispatch \"hl.dsp.focus({workspace = 'r-1'})\"",
 	"on-scroll-down": "hyprctl dispatch \"hl.dsp.focus({workspace = 'r+1'})\"",
 	"on-click": "activate",
-	//"on-click": "hyprctl dispatch \"hl.dsp.focus({ workspace = <id> })\"",
 	"active-only": false,
 	"all-outputs": true,
 	"show-special": true,
@@ -33,15 +32,15 @@
 		"(.*) - Thunar": "  $1",
 		"(.*) - Vivaldi": "  $1"
 	},
-	"max-length": 200,
+	"max-length": 60,
 	"separate-outputs": true
 },
 //	Cliphist  
 "custom/cliphist": {
 	"format": "",
-	"on-click": "sleep 0.1 && cliphist.sh",
-	"on-click-right": "sleep 0.1 && cliphist.sh d",
-	"on-click-middle": "sleep 0.1 && cliphist.sh w",
+	"on-click": "cliphist.sh",
+	"on-click-right": "cliphist.sh d",
+	"on-click-middle": "cliphist.sh w",
 	"tooltip-format": "<b>Clipboard Manager</b>\n<tt><span color='#ffcc66'>LM</span> - copy selected\n<span color='#ffcc66'>MM</span> - wipe clipboard\n<span color='#ffcc66'>RM</span> - delete selected</tt>"
 },
 //	Updates
@@ -74,7 +73,7 @@
 	//"on-click": "vivaldi-stable --proxy-server='http://127.0.0.1:8080'",
 	"on-click": "$BROWSER",
 	"tooltip-format": "Internet Browser"
-},    
+},
 //	Media Player
 "custom/player": {
 	"format": "󱜅",
@@ -134,7 +133,7 @@
 		"on-scroll-down"	: "shift_down"
 	}
 },
-//	Weather	
+//	Weather
 "custom/weather": {
 	"format": "{}",
 	"return-type": "json",
@@ -142,7 +141,7 @@
 	"interval": 3600,
 	"tooltip": true,
 	"on-click": "$TERMINAL --class wttr.sh -e wttr.sh"
-},	
+},
 //	CPU_temp
 "temperature": {
 	"thermal-zone": 2,
@@ -178,7 +177,7 @@
 },
  // Battery
 "battery": {
-    "interval": 1,
+    "interval": 60,
     "states": {
       "good": 80,
       "warning": 20,
@@ -186,7 +185,7 @@
     },
     "format-discharging": "{icon}  {capacity}%",
     "format-charging": "{icon}  {capacity}%",
-	"format-warning": "{icon}  {capacity}%}",
+	"format-warning": "{icon}  {capacity}%",
     //"format-plugged": "  {capacity}%", // An empty format will hide the module
     //"format-alt": "{icon}  {time}",
     //"format-good": "",

@@ -9,11 +9,11 @@
 	"custom/system",
 	"wlr/taskbar",
 	"group/quicklinks",
-	"hyprland/window",
+	"hyprland/window"
 	],
 
 "modules-center": [
-	"hyprland/workspaces",
+	"hyprland/workspaces"
 	],
 
 "modules-right": [
@@ -25,14 +25,14 @@
 	"custom/weather",
 	"clock",
 	"battery",
-	"custom/exit",
+	"custom/exit"
 	],
 
 "group/quicklinks": {"orientation": "horizontal",
 	"modules": [
 		"custom/browser",
 		"custom/filemanager",
-		"custom/player",
+		"custom/player"
 		]
-	}	
+	}
 }

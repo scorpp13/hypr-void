@@ -2,8 +2,8 @@
 exec 200>/tmp/waybar.lock
 flock -n 200 || exit 0
 
-pkill waybar || true
-sleep 0.5
+pkill -x waybar || true
+while pgrep -x waybar >/dev/null; do sleep 0.05; done
 
 themestyle="/colour-bottom"
 if [ -f ~/.cache/.themestyle.sh ]; then
@@ -28,7 +28,5 @@ cfg_file="config"
 css_file="style.css"
 
 waybar -c "$HOME/.config/waybar/themes/$theme/$cfg_file" \
-       -s "$HOME/.config/waybar/themes/$theme/$css_file" &
-
-flock -u 200
-exec 200>&-
+       -s "$HOME/.config/waybar/themes/$theme/$css_file" 200>&- &
+disown

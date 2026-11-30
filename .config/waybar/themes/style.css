@@ -5,7 +5,6 @@
 	border-radius: 0px;
 }
 window#waybar {
-	background-color: rgba(0,0,0,0.8);
 	border-bottom: 0px solid #ffffff;
 	background: transparent;
 	transition-property: background-color;
@@ -199,7 +198,7 @@ window#waybar.empty #window {
 	padding: 3px 8px 3px 8px;
 	margin: 5px 15px 5px 0px;
 	opacity:0.8;
-	border:1px double @backgroundlight;   
+	border:1px double @backgroundlight;
 }
 
 /*	WIREPLUMBER	*/
@@ -271,7 +270,7 @@ window#waybar.empty #window {
 	-gtk-icon-effect: highlight;
 }
 
-/*	WEATHER	*/ 
+/*	WEATHER	*/
 #custom-weather {
 	background: transparent;
 	font-size: 15px;
@@ -299,31 +298,15 @@ window#waybar.empty #window {
 #battery.charging, #battery.plugged {
     color: @textcolor2;
     background: transparent;
-    font-size: 15px;
-	font-weight: bold;
-	border-radius: 20px;
-   	padding: 0px 8px 0px 8px;
-	margin: 5px 15px 5px 0px;
 	opacity:0.8;
-	border:1px double @backgroundlight;
 }
 #battery.warning:not(.charging) {
     background: #ffed00;
-	font-size: 15px;
-	font-weight: bold;
     color: #000000;
-	border-radius: 20px;
-	padding: 0px 8px 0px 8px;
-	margin: 5px 15px 5px 0px;
 	opacity:1.0;
 }
 #battery.critical:not(.charging) {
     background: #dc2f2f;
-	font-size: 15px;
-	font-weight: bold;
     color: @textcolor2;
-	border-radius: 20px;
-	padding: 0px 8px 0px 8px;
-	margin: 5px 15px 5px 0px;
 	opacity:1.0;
 }
