@@ -1,4 +1,4 @@
-active_border = "rgba(5B79AB77)"
-inactive_border = "rgba(0d0c0f33)"
-background_color = "rgba(0d0c0fFF)"
-border_color = "rgba(8B7B94AA) rgba(8B7B9477)"
+active_border = "rgba(6C809F77)"
+inactive_border = "rgba(05091333)"
+background_color = "rgba(050913FF)"
+border_color = "rgba(738AAFAA) rgba(738AAF77)"

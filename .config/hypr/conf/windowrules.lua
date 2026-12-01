@@ -97,25 +97,19 @@ hl.window_rule({
 	size = { 950, 600 },
 })
 
--- Browser tile
+-- Browser tile & idle inhibit in fullscreen mode
 hl.window_rule({
 	name = "vivaldi-stable",
 	match = { class = "vivaldi-stable" },
 	tile = true,
-})
-
--- Browser iddle inhibit in fullscreen mode
-hl.window_rule({
-	name = "vivaldi-stable",
-	match = { class = "vivaldi-stable" },
-	idle_inhibit = fullscreen,
+	idle_inhibit = "fullscreen",
 })
 
 -- mpv iddle inhibit in fullscreen mode
 hl.window_rule({
 	name = "mpv",
 	match = { class = "mpv" },
-	idle_inhibit = fullscreen,
+	idle_inhibit = "fullscreen",
 })
 
 -- gtk-layer-shell layer rule
