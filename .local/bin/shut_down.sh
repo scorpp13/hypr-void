@@ -1,9 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
-timeout=10
+timeout=5
 start_time=$(date +%s)
-client_pids=$(hyprctl clients -j | jq -r '.[].pid')
+client_pids=$(hyprctl clients -j | jq -r '[.[].pid | select(. != null and . > 0)] | unique | .[]')
 
 # If no clients, nothing to do
 [ -n "${client_pids}" ] || exit 0
