@@ -137,7 +137,7 @@
 "custom/weather": {
 	"format": "{}",
 	"return-type": "json",
-	"exec": "weather.sh 'Псков' 2> /dev/null",
+	"exec": "weather.sh 2> /dev/null",
 	"interval": 3600,
 	"tooltip": true,
 	"on-click": "$TERMINAL --class wttr.sh -e wttr.sh"

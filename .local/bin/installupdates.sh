@@ -7,12 +7,11 @@ BLUE='\033[0;34m'
 echo -e "${BLUE}"
 cat <<"EOF"
 ┳┳  ┳┓┏┓┏┳┓┏┓
-┃┃┏┓┃┃┣┫ ┃ ┣ 
+┃┃┏┓┃┃┣┫ ┃ ┣
 ┗┛┣┛┻┛┛┗ ┻ ┗┛
-  ┛          
+  ┛
 EOF
 
-cleanup() { :; }
 trap 'notify-send "Update interrupted"; exit 0' INT TERM
 
 if gum confirm "Start update right now?"; then

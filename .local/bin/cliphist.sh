@@ -2,7 +2,8 @@
 
 case "${1:-}" in
   d)
-	cliphist list | fuzzel -d --with-nth 2 | cliphist delete
+	sel=$(cliphist list | fuzzel -d --with-nth 2)
+	[ -n "$sel" ] && printf '%s\n' "$sel" | cliphist delete
 	;;
   w)
 	if [ "$(printf 'Wipe clipboard\nCancel' | fuzzel -d)" = "Wipe clipboard" ]; then
@@ -10,6 +11,7 @@ case "${1:-}" in
     fi
     ;;
   *)
-    cliphist list | fuzzel -d --with-nth 2 | cliphist decode | wl-copy
+    sel=$(cliphist list | fuzzel -d --with-nth 2)
+    [ -n "$sel" ] && printf '%s\n' "$sel" | cliphist decode | wl-copy
     ;;
 esac

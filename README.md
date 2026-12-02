@@ -7,8 +7,7 @@
 # Hypr-Void environment
 
 A working configuration of Hyprland for Void Linux.
-- A new config based on lua script language.
-- Old version based on hyprlang is also available.
+- Сonfig based on lua script language.
 - Dynamic desktop themes with pywal accent colors.
 
 > [!NOTE]

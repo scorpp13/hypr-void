@@ -8,15 +8,14 @@ echo -e "${CYAN}"
 cat <<"EOF"
 ┳┳┓•
 ┃┃┃┓┏┓┏┓┏┓┏┓
-┛ ┗┗┛ ┛ ┗┛┛ 
+┛ ┗┗┛ ┛ ┗┛┛
 EOF
 
-cleanup() { :; }
 trap 'notify-send "xmirror interrupted"; exit 0' INT TERM
 
 if gum confirm "Change an existing xbps mirror?"; then
   gum spin --title "Starting xmirror..." -- sleep 0.5
-  sudo xmirror
+  sudo xmirror || { notify-send "Canceled by user"; exit 0; }
 else
   notify-send "Canceled by user"
   exit 130

@@ -1,15 +1,14 @@
 #!/bin/bash
 
-text=$(curl ru.wttr.in/$1?format=1)
-
-if [[ $? == 0 ]]; then
-	text=$(echo "$text" | sed -E "s/\s+/ /g")
-	tooltip=$(curl ru.wttr.in/$1?format=%l:+%C+%c+%t+%w+%m)
-	if [[ $? == 0 ]]; then
-		tooltip=$(echo "$tooltip" | sed -E "s/\s+/ /g")
-		echo "{\"text\":\"$text\", \"tooltip\":\"$tooltip\"}"
-		exit
+if text=$(curl -fsS --max-time 8 -G --data-urlencode "format=1" "https://wttr.in"); then
+	text=$(echo "$text" | sed -E 's/[[:space:]]+/ /g; s/^ //; s/ $//')
+	if [[ -n "$text" && "$text" != *"Unknown location"* ]]; then
+		if tooltip=$(curl -fsS --max-time 8 -G --data-urlencode "format=%l:+%C+%c+%t+%w+%m" "https://wttr.in"); then
+			tooltip=$(echo "$tooltip" | sed -E 's/[[:space:]]+/ /g; s/^ //; s/ $//')
+			printf '{"text":"%s", "tooltip":"%s"}\n' "${text//\"/\\\"}" "${tooltip//\"/\\\"}"
+			exit 0
+		fi
 	fi
 fi
 
-echo "{\"text\":\"Service Unavailable\", \"tooltip\":\"Service Unavailable\"}
+echo '{"text":"Service Unavailable", "tooltip":"Service Unavailable"}'

@@ -1,13 +1,13 @@
 #!/bin/bash
 
 . "${HOME}/.cache/wal/colors.sh"
-b=$(echo "$color7"ff | sed 's/#//')
-t=$(echo "$color0"ff | sed 's/#//')
-m=$(echo "$color3"ff | sed 's/#//')
-s=$(echo "$color1"ff | sed 's/#//')
-S=$(echo "$color7"ff | sed 's/#//')
-M=$(echo "$color3"ff | sed 's/#//')
-C=$(echo "$color1"ff | sed 's/#//')
+b="${color7#\#}ff"
+t="${color0#\#}ff"
+m="${color3#\#}ff"
+s="${color1#\#}ff"
+S="${color7#\#}ff"
+M="${color3#\#}ff"
+C="${color1#\#}ff"
 
 settings="$HOME/.config/gtk-3.0/settings.ini"
 icon=$(sed -n 's/^gtk-icon-theme-name=//p' "$settings")
@@ -15,11 +15,10 @@ gtk_font=$(sed -n 's/^gtk-font-name=//p' "$settings")
 size="${gtk_font##* }"
 font="${gtk_font% "$size"}"
 
-if grep -q "top" ~/.cache/.themestyle.sh ; then
-		 anchor="top-left"
-	elif grep -q "bottom" ~/.cache/.themestyle.sh ; then
-		 anchor="bottom-left"
-	else anchor="bottom-left"
+if grep -q "top" ~/.cache/.themestyle.sh 2>/dev/null; then
+	anchor="top-left"
+else
+	anchor="bottom-left"
 fi
 
 cat > ~/.config/fuzzel/_fuzzel.ini<< EOF

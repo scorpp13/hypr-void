@@ -1,5 +1,7 @@
 #!/bin/bash
 
+TERMINAL="${TERMINAL:-kitty}"
+
 option1="	Font search"
 option2="	Convert to jpg"
 option3="󰙴	Merge images"
@@ -9,7 +11,7 @@ option6="	User apps"
 
 options="$option1\n$option2\n$option3\n$option4\n$option5\n$option6"
 
-choice=$(echo -e "$options" | fuzzel -d) 
+choice=$(echo -e "$options" | fuzzel -d)
 
 case $choice in
 	"$option1")

@@ -13,28 +13,27 @@ cat <<"EOF"
 ┗┛┗┛┗┛┛┗┛┗
 EOF
 
-cleanup() { :; }
 trap 'notify-send "CleanUp interrupted"; exit 0' INT TERM
 
 orphans="$(xbps-remove -on | wc -l | tr -d ' ')"
 
 if [ "$orphans" -ne 0 ]; then
 	echo -e "${NONE}Found ${PURPLE}$orphans ${NONE}orphan packages"
-  else
+else
 	notify-send "Nothing to clean"
 	exit 0
 fi
 
-type=$(gum choose "Orphan Purge" "Full CleanUp")
+type=$(gum choose "Orphan Purge" "Full CleanUp" || true)
 
 if [ "$type" = "Orphan Purge" ]; then
 	gum spin --title "Purging Orphan Packages..." -- sleep 0.5
 	sudo xbps-remove -o
-  elif [ "$type" = "Full CleanUp" ]; then
+elif [ "$type" = "Full CleanUp" ]; then
 	gum spin --title "Starting Full System CleanUp..." -- sleep 0.5
 	sudo xbps-remove -o
 	sudo xbps-remove -OO
-  else
+else
 	notify-send "Canceled by user"
 	exit 130
 fi

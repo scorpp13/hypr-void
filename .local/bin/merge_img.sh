@@ -16,7 +16,7 @@ FIRST=${INPUT%%$'\n'*}
 BASENAME=$(basename "$FIRST")
 EXTENSION="${BASENAME##*.}"
 
-OUTPUT="merge_$(date '+d%m%y_%H%M%S')"
+OUTPUT="merge_$(date '+%d%m%y_%H%M%S')"
 FORMAT=$(gum input --prompt "Merging format: " --placeholder "columns X lines")
 
 if gum confirm "Merge selected images?"; then

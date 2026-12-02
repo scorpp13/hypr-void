@@ -40,4 +40,4 @@ printf 'origin = %s\nfont = %s 14\nicon_theme = %s\nframe_color = "%s"\nforegrou
   "$origin" "$font" "$icon" "$frame_color" "$foreground" "$background" >> "$tmp"
 
 mv "$tmp" "$config"
-dunstctl reload
+dunstctl reload 2>/dev/null || { pkill -x dunst; hyprctl dispatch "hl.dsp.exec_cmd('dunst')" >/dev/null 2>&1 || true; }

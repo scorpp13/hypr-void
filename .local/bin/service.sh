@@ -6,21 +6,14 @@ echo ""
 
 if gum confirm "Show Help?"; then
   vsv --help
+  echo ""
+  if ! gum confirm "Stayin' Shell?"; then
+    exit 0
+  fi
 fi
 
-echo ""
-echo ""
-
-if gum confirm "Stayin' Shell?"; then
-  check_and_start() {
-    bin=$1
-
-    if ! pgrep -x "$bin" >/dev/null 2>&1; then
-      "$bin"
-    else
-      "$SHELL"
-    fi
-  }
-
-  check_and_start "/usr/bin/fish"
+if command -v fish >/dev/null 2>&1; then
+  exec fish
+else
+  exec "${SHELL:-/bin/bash}"
 fi
