@@ -54,10 +54,10 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 ```
 
 > [!WARNING]
-> - Gum v2 has a lot of bugs, that cause my scripts to malfunction.<br>
-> To ensure everything works correctly, download the gum v1.7 binary from [official GitHub page](https://github.com/charmbracelet/gum/releases/download/v0.17.0/gum_0.17.0_Linux_x86_64.tar.gz).<br>
-> Extract the archive and replace the installed binary with v1.7 (`/usr/bin/gum`).<br>
-> You can also use included `gum` binary v1.7, which was downloaded from official release page.
+> - `gum` v2 has bugs that cause some scripts to malfunction.<br>
+> To ensure everything works out of the box, `install.sh` installs the tested `gum` v1.7 binary into `/usr/local/bin/gum`<br>
+> (which takes priority over `/usr/bin/gum` and will not be overwritten during `xbps-install -Su`).<br>
+> If you want to switch back to the system version later, simply remove `/usr/local/bin/gum` (`sudo rm -f /usr/local/bin/gum`).
 >
 > - Hyprpolkitagent is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
 > <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins><br>

@@ -27,6 +27,7 @@ required_files=(
     .gtkrc-2.0
     .alias
     .vimrc
+    gum
     issue
     necessary-packages
 )
@@ -40,7 +41,7 @@ done
 
 echo "Updating xbps..."
 
-sudo xbps-install -u xbps
+sudo xbps-install -Su xbps
 sudo xbps-install -Syu
 
 # Enable required repositories
@@ -144,6 +145,7 @@ echo "  $BACKUP_DIR"
 # Existing unrelated files inside these directories are preserved.
 cp -a .config "$HOME/"
 cp -a .local "$HOME/"
+fc-cache -fv >/dev/null 2>&1 || true
 cp -a .vim "$HOME/"
 
 cp -a \
@@ -157,6 +159,9 @@ cp -a \
 
 # Install the system issue file.
 sudo cp -f issue /etc/issue
+
+# Install the working gum v1.7 binary to /usr/local/bin (overrides /usr/bin/gum without breaking xbps)
+sudo install -Dm755 gum /usr/local/bin/gum
 
 # pipx uses ~/.local/bin, but the newly copied .bashrc is not loaded
 # into the current installer process.
