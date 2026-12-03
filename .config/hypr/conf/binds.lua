@@ -48,8 +48,6 @@ hl.bind(mainMod .. " + PRINT",	  hl.dsp.exec_cmd("screenshot.sh"),
 								  { description = "ScreenShoter" })
 hl.bind(mainMod .. " + B",		  hl.dsp.exec_cmd("$BROWSER"),
 								  { description = "Browser" })
-hl.bind(mainMod .. " + A",		  hl.dsp.exec_cmd("sol"),
-								  { description = "Aisleriot" })
 hl.bind(mainMod .. " + C",		  hl.dsp.exec_cmd("galculator"),
 								  { description = "Calculator" })
 hl.bind(mainMod .. " + H",		  hl.dsp.exec_cmd("$TERMINAL --class floating -e top"),
