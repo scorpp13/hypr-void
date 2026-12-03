@@ -30,7 +30,7 @@ hl.window_rule({
 -- $VOLUME_CONTROL rule
 hl.window_rule({
 	name = "$VOLUME_CONTROL",
-	match = { title = ".*pipewire.*" },
+	match = { title = "(?i).*pipewire.*" },
 	float = true,
 	persistent_size = true,
 })
