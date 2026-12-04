@@ -46,14 +46,14 @@
 //	Updates
 "custom/updates": {
 	"format": "󰶡  {}",
-	"tooltip-format": "<b>Update Manager</b>\n<tt><span color='#ffcc66'>LM</span> - install updates\n<span color='#ffcc66'>MM</span> - clean orphans\n<span color='#ffcc66'>RM</span> - mirror change</tt>",
+	"tooltip-format": "<b>Update Manager</b>\n<tt><span color='#ffcc66'>LM</span> - install updates\n<span color='#ffcc66'>MM</span> - mirror change\n<span color='#ffcc66'>RM</span> - clean orphans</tt>",
 	"escape": true,
 	"return-type": "json",
 	"exec": "updates.sh",
 	"restart-interval": 3600,
 	"on-click": "$TERMINAL --class floating -e installupdates.sh && ~/.config/waybar/launch.sh",
-	"on-click-middle": "$TERMINAL --class floating -e cleanup.sh",
-	"on-click-right": "$TERMINAL --class floating -e mirrorlist.sh"
+	"on-click-right": "$TERMINAL --class floating -e cleanup.sh",
+	"on-click-middle": "$TERMINAL --class floating -e mirrorlist.sh"
 },
 //	Themes 
 "custom/themes": {
