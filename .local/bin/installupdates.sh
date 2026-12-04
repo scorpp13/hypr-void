@@ -22,7 +22,6 @@ else
   exit 130
 fi
 
-
 notify-send "Update complete"
 echo -e "${GREEN}"
 read -rp "Press Enter to continue" </dev/tty
