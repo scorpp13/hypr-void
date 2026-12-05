@@ -1,0 +1,51 @@
+/* -----------------------------------------------------
+ * Import Pywal colors
+ * ----------------------------------------------------- */
+@import '../../../../.cache/wal/colors-waybar.css';
+
+@define-color backgroundlight @color8;
+@define-color backgrounddark @color8;
+@define-color workspacesbackground1 @color8;
+@define-color workspacesbackground2 #FFFFFF;
+@define-color bordercolor @color8;
+@define-color textcolor1 @color8;
+@define-color textcolor2 #FFFFFF;
+@define-color textcolor3 #FFFFFF;
+@define-color iconcolor #FFFFFF;
+
+@import '../style.css';
+
+/* -----------------------------------------------------
+ * Monochrome bar overrides
+ * ----------------------------------------------------- */
+window#waybar {
+    background: rgba(18, 18, 18, 0.72);
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#workspaces, #window, #taskbar, #custom-updates, #custom-updates.zero,
+#custom-updates.green, #custom-updates.yellow, #language, #clock,
+#wireplumber, #tray, #custom-weather, #battery {
+    background: transparent;
+    border: none;
+}
+
+#workspaces button.active {
+    background: #FFFFFF;
+    color: #121212;
+    opacity: 1.0;
+}
+
+#custom-appmenu,
+#custom-exit {
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    opacity: 1.0;
+}
+
+#custom-appmenu:hover,
+#custom-exit:hover {
+    background: #FFFFFF;
+    color: #121212;
+}

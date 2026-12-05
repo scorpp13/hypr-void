@@ -1,0 +1,204 @@
+{
+//	Workspaces
+"hyprland/workspaces" : {
+	"on-scroll-up": "hyprctl dispatch \"hl.dsp.focus({workspace = 'r-1'})\"",
+	"on-scroll-down": "hyprctl dispatch \"hl.dsp.focus({workspace = 'r+1'})\"",
+	"on-click": "activate",
+	"active-only": false,
+	"all-outputs": true,
+	"show-special": true,
+	"special-visible-only": false,
+	"format": "{}",
+	"format-icons": {
+		"urgent": "",
+		"active": "",
+		"default": ""
+	},
+"persistent-workspaces": {"*": 4}
+},
+//	Taskbar
+"wlr/taskbar": {
+	"all-outputs": true,
+	"icon-size": 18,
+	"tooltip-format": "{name}",
+	"on-click": "activate",
+	"on-click-middle": "close"
+},
+//	Window
+"hyprland/window": {
+	"format": "{}",
+	"rewrite": {
+		"(.*) - Geany": "  $1",
+		"(.*) - Thunar": "  $1",
+		"(.*) - Vivaldi": "  $1"
+	},
+	"max-length": 60,
+	"separate-outputs": true
+},
+//	Cliphist  
+"custom/cliphist": {
+	"format": "",
+	"on-click": "cliphist.sh",
+	"on-click-right": "cliphist.sh d",
+	"on-click-middle": "cliphist.sh w",
+	"tooltip-format": "<b>Clipboard Manager</b>\n<tt><span color='#ffcc66'>LM</span> - copy selected\n<span color='#ffcc66'>MM</span> - wipe clipboard\n<span color='#ffcc66'>RM</span> - delete selected</tt>"
+},
+//	Updates
+"custom/updates": {
+	"format": "󰶡  {}",
+	"tooltip-format": "<b>Update Manager</b>\n<tt><span color='#ffcc66'>LM</span> - install updates\n<span color='#ffcc66'>MM</span> - mirror change\n<span color='#ffcc66'>RM</span> - clean orphans</tt>",
+	"escape": true,
+	"return-type": "json",
+	"exec": "updates.sh",
+	"restart-interval": 3600,
+	"on-click": "$TERMINAL --class floating -e installupdates.sh && ~/.config/waybar/launch.sh",
+	"on-click-right": "$TERMINAL --class floating -e cleanup.sh",
+	"on-click-middle": "$TERMINAL --class floating -e mirrorlist.sh"
+},
+//	Themes 
+"custom/themes": {
+	"format": "",
+	"on-click": "themes.sh",
+	"tooltip-format": "Desktop Themes"
+},
+//	File Manager
+"custom/filemanager": {
+	"format": "",
+	"on-click": "$TERMINAL -e $CLI_FM",
+	"tooltip-format": "File Manager"
+},
+//	Web Browser
+"custom/browser": {
+	"format": "",
+	//"on-click": "vivaldi-stable --proxy-server='http://127.0.0.1:8080'",
+	"on-click": "$BROWSER",
+	"tooltip-format": "Internet Browser"
+},
+//	Media Player
+"custom/player": {
+	"format": "󱜅",
+	"on-click": "$MEDIAPLAYER",
+	"tooltip-format": "Media Player"
+},
+//	Scripts
+"custom/script": {
+	"format": "",
+	"on-click": "script.sh",
+	"tooltip-format": "Custom Scripts"
+},
+//	System
+"custom/system": {
+	"format": "",
+	"on-click": "system.sh",
+	"tooltip-format": "System Manager"
+},
+//	App Menu
+"custom/appmenu": {
+	"format": "",
+	"on-click": "fuzzel",
+	"on-click-right": "keybindings.sh",
+	"tooltip-format": "<b>Main Menu</b>\n<tt><span color='#ffcc66'>LM</span> - Applications\n<span color='#ffcc66'>RM</span> - Keybinds</tt>"
+},
+//	Power Menu
+"custom/exit": {
+	"format": "",
+	"on-click": "wlogout",
+	"tooltip-format": "Power Menu"
+},
+//	System tray
+"tray": {
+	"icon-size": 16,
+	"spacing": 10
+},
+//	Clock
+"clock": {
+	"tooltip-format": "<span color='#dfff00'><big><b>{:L%a %d %B}</b></big></span>\n\n<tt>{calendar}</tt>",
+	//"format-alt": "{:%d-%m-%Y}",
+	"calendar": {
+		"mode"          : "year",
+		"mode-mon-col"  : 3,
+		//"weeks-pos"		: "right",
+		"on-scroll"     : 1,
+			"format": {
+				"months"	: "<span color='#ffead3'><b>{}</b></span>",
+				"days"		: "<span color='#ffeedd'>{}</span>",
+				//"weeks"		: "<span color='#ffffff'><b>{}</b></span>",
+				"weekdays"	: "<span color='#ffcc66'><b>{}</b></span>",
+				"today"		: "<span color='#bfff00'><b>{}</b></span>"
+			}
+		},
+	"actions": {
+		"on-click"			: "mode",
+		"on-scroll-up"		: "shift_up",
+		"on-scroll-down"	: "shift_down"
+	}
+},
+//	Weather
+"custom/weather": {
+	"format": "{}",
+	"return-type": "json",
+	"exec": "weather.sh 2> /dev/null",
+	"interval": 600,
+	"tooltip": true,
+	"on-click": "$TERMINAL --class wttr.sh -e wttr.sh"
+},
+//	CPU_temp
+"temperature": {
+	"thermal-zone": 2,
+	"critical-threshold": 80,
+	"format-critical": "{temperatureC}°C",
+	"format": "",
+	"on-click": "$TERMINAL --class floating -e top -i",
+	"tooltip": false
+},
+//	Language
+"hyprland/language": {
+	"on-click": "hyprctl switchxkblayout at-translated-set-2-keyboard next",
+	//"on-click": "hyprctl switchxkblayout lenovo-lenovo-calliope-usb-keyboard next",
+	"format": "{}",
+	"format-en": "EN",
+	"format-ru": "RU",
+	"keyboard-name": "at-translated-set-2-keyboard",
+	//"keyboard-name": "lenovo-lenovo-calliope-usb-keyboard"
+},
+//	Wireplumber
+"wireplumber": {
+	"format": "{icon} {volume}%",
+	"format-muted": "",
+	"format-source": " {volume}%",
+	"format-source-muted": "",
+	"tooltip-format": "LM - volume control\nMM - mute (unmute)\nSCR - vol_up (down)",
+	"tooltip": true,
+	"format-icons": {
+		"default": [" ", " ", "󰕾 ", " "]
+	},
+	"on-click": "$VOLUME_CONTROL",
+	"on-click-middle": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+},
+ // Battery
+"battery": {
+    "interval": 60,
+    "states": {
+      "good": 80,
+      "warning": 20,
+      "critical": 10
+    },
+    "format-discharging": "{icon}  {capacity}%",
+    "format-charging": "{icon}  {capacity}%",
+	"format-warning": "{icon}  {capacity}%",
+    //"format-plugged": "  {capacity}%", // An empty format will hide the module
+    //"format-alt": "{icon}  {time}",
+    //"format-good": "",
+    "format-icons": {
+		"discharging": ["󰪞", "󰪟", "󰪠", "󰪡", "󰪢", "󰪣", "󰪤", "󰪥"],
+		"charging": ["󰢟", "󰢜", "󰢝", "󰢞", "󱃌"],
+		"warning": ["󱃍"]
+	}
+},
+//	Other
+"user": {
+	"format": "{user}",
+	"interval": 60,
+	"icon": false
+}
+}
