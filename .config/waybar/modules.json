@@ -138,7 +138,7 @@
 	"format": "{}",
 	"return-type": "json",
 	"exec": "weather.sh 2> /dev/null",
-	"interval": 3600,
+	"interval": 600,
 	"tooltip": true,
 	"on-click": "$TERMINAL --class wttr.sh -e wttr.sh"
 },
