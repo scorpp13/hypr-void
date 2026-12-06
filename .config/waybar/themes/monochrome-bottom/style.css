@@ -21,7 +21,7 @@
 window#waybar {
     background: rgba(18, 18, 18, 0.72);
     border: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 #workspaces, #window, #taskbar, #custom-updates, #custom-updates.zero,
