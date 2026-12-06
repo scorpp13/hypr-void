@@ -33,9 +33,9 @@ git clone https://github.com/scorpp13/hypr-void.git ~/hypr-void
 
 <details>
 <summary><i>Click here to view mirrors</i></summary>
-> https://gitlab.com/scorpp13/hypr-void
+→ https://gitlab.com/scorpp13/hypr-void
 <br>
-> https://codeberg.org/scorpp13/hypr-void
+→ https://codeberg.org/scorpp13/hypr-void
 <br>
 → https://sourcecraft.dev/scorpp13/hypr-void
 <br>
@@ -59,17 +59,17 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 > <ins>If you want to switch back</ins> to the system version later, simply run: `sudo rm -f /usr/local/bin/gum`
 >
 > * `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
-> <ins>If you want to use `hyprpolkitagent`</ins>, you need to make a small change to the Hyprland autostart configuration file:
->   > edit the file `~/.config/hypr/conf/autostart.lua`<br>
->   > find the line including `polkit-kde-authentication-agent-1`<br>
->   > replace it with `hyprpolkitagent`
+> <ins>If you want to use hyprpolkitagent</ins>, you need to make a small change to the Hyprland autostart configuration file:
+>   > * edit the file `~/.config/hypr/conf/autostart.lua`<br>
+>   > * find the line including `polkit-kde-authentication-agent-1`<br>
+>   > * replace it with `hyprpolkitagent`
 <hr>
 
 ### Final steps
 
 > [!IMPORTANT]
 > <ins>After launching the Hypr-Void environment for the first time:</ins>
->   > Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
+>   > * Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
 >   > Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
 >   > Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
 >   > Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
