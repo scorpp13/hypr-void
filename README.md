@@ -53,7 +53,7 @@ For systems with sound card `sof-essx8336`, copy the preconfig file:
 sudo cp -f alsa-base.conf /etc/modprobe.d/
 ```
 
-
+<br>
 > [!WARNING]
 > * `gum` v2 has bugs that cause some scripts to malfunction.<br>
 > To ensure everything works out of the box, `install.sh` installs the tested `gum` v1.7 binary into `/usr/local/bin/gum` (which takes priority over `/usr/bin/gum`).<br>
