@@ -20,15 +20,14 @@
  * ----------------------------------------------------- */
 window#waybar {
     background: rgba(18, 18, 18, 0.72);
-    border: none;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 #workspaces, #window, #taskbar, #custom-updates, #custom-updates.zero,
 #custom-updates.green, #custom-updates.yellow, #language, #clock,
 #wireplumber, #tray, #custom-weather, #battery {
     background: transparent;
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 #workspaces button.active {
@@ -42,6 +41,7 @@ window#waybar {
     background: rgba(255, 255, 255, 0.12);
     color: #FFFFFF;
     opacity: 1.0;
+    border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 #custom-appmenu:hover,
