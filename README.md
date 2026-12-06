@@ -60,19 +60,19 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 >
 > - `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
 > <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins><br>
-> - edit the file `~/.config/hypr/conf/autostart.lua`<br>
-> - find the line including `polkit-kde-authentication-agent-1`<br>
-> - replace it with `hyprpolkitagent`
+> -- edit the file `~/.config/hypr/conf/autostart.lua`<br>
+> -- find the line including `polkit-kde-authentication-agent-1`<br>
+> -- replace it with `hyprpolkitagent`
 <hr>
 
 ### Final steps
 
 > [!IMPORTANT]
 > <ins>After launching the Hypr-Void environment for the first time:</ins><br>
-> - Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
-> - Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
-> - Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
-> - Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
+> -- Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
+> -- Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
+> -- Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
+> -- Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
 > <br>
 > <b>Default applications:</b><br>
 > - browser = vivaldi<br>
