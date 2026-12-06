@@ -33,9 +33,9 @@ git clone https://github.com/scorpp13/hypr-void.git ~/hypr-void
 
 <details>
 <summary><i>Click here to view mirrors</i></summary>
-→ https://gitlab.com/scorpp13/hypr-void
+> https://gitlab.com/scorpp13/hypr-void
 <br>
-→ https://codeberg.org/scorpp13/hypr-void
+> https://codeberg.org/scorpp13/hypr-void
 <br>
 → https://sourcecraft.dev/scorpp13/hypr-void
 <br>
@@ -56,10 +56,10 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 > [!WARNING]
 > * `gum` v2 has bugs that cause some scripts to malfunction.<br>
 > To ensure everything works out of the box, `install.sh` installs the tested `gum` v1.7 binary into `/usr/local/bin/gum` (which takes priority over `/usr/bin/gum`).<br>
-> <ins>If you want to switch back to the system version later, simply run</ins> `sudo rm -f /usr/local/bin/gum`
+> <ins>If you want to switch back</ins> to the system version later, simply run: `sudo rm -f /usr/local/bin/gum`
 >
 > * `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
-> <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins> >
+> <ins>If you want to use `hyprpolkitagent`</ins>, you need to make a small change to the Hyprland autostart configuration file:
 >   > edit the file `~/.config/hypr/conf/autostart.lua`<br>
 >   > find the line including `polkit-kde-authentication-agent-1`<br>
 >   > replace it with `hyprpolkitagent`
@@ -68,11 +68,11 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 ### Final steps
 
 > [!IMPORTANT]
-> <ins>After launching the Hypr-Void environment for the first time:</ins><br>
-> ** Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
-> ** Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
-> ** Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
-> ** Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
+> <ins>After launching the Hypr-Void environment for the first time:</ins>
+>   > Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
+>   > Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
+>   > Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
+>   > Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
 > <br>
 > <b>Default applications:</b><br>
 > * browser = vivaldi<br>
