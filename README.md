@@ -59,10 +59,10 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 > <ins>If you want to switch back to the system version later, simply run</ins> `sudo rm -f /usr/local/bin/gum`
 >
 > * `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
-> <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins>
-> > edit the file `~/.config/hypr/conf/autostart.lua`<br>
-> > find the line including `polkit-kde-authentication-agent-1`<br>
-> > replace it with `hyprpolkitagent`
+> <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins> >
+>   > edit the file `~/.config/hypr/conf/autostart.lua`<br>
+>   > find the line including `polkit-kde-authentication-agent-1`<br>
+>   > replace it with `hyprpolkitagent`
 <hr>
 
 ### Final steps
