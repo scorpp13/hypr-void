@@ -57,7 +57,7 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 > * `gum` v2 has bugs that cause some scripts to malfunction.<br>
 > To ensure everything works out of the box, `install.sh` installs the tested `gum` v1.7 binary into `/usr/local/bin/gum` (which takes priority over `/usr/bin/gum`).<br>
 > <ins>If you want to switch back</ins> to the system version later, simply run: `sudo rm -f /usr/local/bin/gum`
->
+> <br>
 > * `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
 > <ins>If you want to use hyprpolkitagent</ins>, you need to make a small change to the Hyprland autostart configuration file:
 >   > * edit the file `~/.config/hypr/conf/autostart.lua`<br>
@@ -69,19 +69,18 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 
 > [!IMPORTANT]
 > * <ins>After launching the Hypr-Void environment for the first time:</ins>
->   > * Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
->   > * Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
->   > * Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
->   > * Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).
->
->
+>   > * run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer
+>   > * reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache)
+>   > * install your preferred apps and then run `userapps.sh` to integrate them into the config
+>   > * uninstall unnecessary user-defined apps and then remove their configs
+> <br>
 > * <ins>Default applications:</ins>
->   > * browser = vivaldi<br>
->   > * terminal = kitty<br>
->   > * gui filemanager = thunar<br>
->   > * cli filemanager = vifm<br>
->   > * mediaplayer = mpv<br>
->   > * volume control = pwvucontrol<br>
+>   > * browser = `vivaldi`
+>   > * terminal = `kitty`
+>   > * gui filemanager = `thunar`
+>   > * cli filemanager = `vifm`
+>   > * mediaplayer = `mpv`
+>   > * volume control = `pwvucontrol`
 <hr>
 
 ### Enjoy
