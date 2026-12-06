@@ -7,14 +7,14 @@
 # Hypr-Void environment
 
 A working configuration of Hyprland for Void Linux.
-- Config based on lua script language.
-- Dynamic desktop themes with pywal accent colors.
+* Config based on lua script language.
+* Dynamic desktop themes with pywal accent colors.
 
 > [!NOTE]
-> - The Hypr-Void environment is designed for use with a clean installation of the Void Linux base system. It can also be used on an existing system.
-> - A new installation script will create a backup of your configuration files. During installation, the script will check your system before making any changes. If anything goes wrong, the script will exit. You can later check for errors before making changes.
-> - Please note that Hyprland is not officially supported in Void Linux. Necessary binaries from a third-party repository are used. Some of them may be disabled or conflict with system libraries.
-> - In this case, you can remove them from `necessary-packages`. I don't recommend doing this. Otherwise, the Hypr-Void environment will not function properly until you make the necessary changes to the environment configuration files.<br>
+> * The Hypr-Void environment is designed for use with a clean installation of the Void Linux base system. It can also be used on an existing system.
+> * A new installation script will create a backup of your configuration files. During installation, the script will check your system before making any changes. If anything goes wrong, the script will exit. You can later check for errors before making changes.
+> * Please note that Hyprland is not officially supported in Void Linux. Necessary binaries from a third-party repository are used. Some of them may be disabled or conflict with system libraries.
+> * In this case, you can remove them from `necessary-packages`. I don't recommend doing this. Otherwise, the Hypr-Void environment will not function properly until you make the necessary changes to the environment configuration files.<br>
 > <br><ins>Replaceable apps that don't affect the Hypr-Void environment are user-defined apps:</ins><br>
 > browser, terminal emulator, GUI file manager, CLI file manager, media player, volume control.
 
@@ -54,33 +54,33 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 ```
 
 > [!WARNING]
-> - `gum` v2 has bugs that cause some scripts to malfunction.<br>
+> * `gum` v2 has bugs that cause some scripts to malfunction.<br>
 > To ensure everything works out of the box, `install.sh` installs the tested `gum` v1.7 binary into `/usr/local/bin/gum` (which takes priority over `/usr/bin/gum`).<br>
 > <ins>If you want to switch back to the system version later, simply run</ins> `sudo rm -f /usr/local/bin/gum`
 >
-> - `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
+> * `hyprpolkitagent` is not particularly stable, so `kde-polkit-agent` was chosen instead.<br>
 > <ins>If you want to use hyprpolkitagent, you need to make a small change to the Hyprland autostart configuration file:</ins><br>
-> * edit the file `~/.config/hypr/conf/autostart.lua`<br>
-> * find the line including `polkit-kde-authentication-agent-1`<br>
-> * replace it with `hyprpolkitagent`
+> ** edit the file `~/.config/hypr/conf/autostart.lua`<br>
+> ** find the line including `polkit-kde-authentication-agent-1`<br>
+> ** replace it with `hyprpolkitagent`
 <hr>
 
 ### Final steps
 
 > [!IMPORTANT]
 > <ins>After launching the Hypr-Void environment for the first time:</ins><br>
-> -- Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
-> -- Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
-> -- Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
-> -- Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
+> ** Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
+> ** Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
+> ** Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
+> ** Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
 > <br>
 > <b>Default applications:</b><br>
-> - browser = vivaldi<br>
-> - terminal = kitty<br>
-> - gui filemanager = thunar<br>
-> - cli filemanager = vifm<br>
-> - mediaplayer = mpv<br>
-> - volume control = pwvucontrol<br>
+> * browser = vivaldi<br>
+> * terminal = kitty<br>
+> * gui filemanager = thunar<br>
+> * cli filemanager = vifm<br>
+> * mediaplayer = mpv<br>
+> * volume control = pwvucontrol<br>
 
 ### Enjoy
 #### `^;^`
