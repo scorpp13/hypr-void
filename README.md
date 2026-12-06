@@ -72,15 +72,17 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 >   > * Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
 >   > * Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
 >   > * Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
->   > * Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
+>   > * Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).
 >
-> * <b>Default applications:</b>
+>
+> * <ins>Default applications:</ins>
 >   > * browser = vivaldi<br>
 >   > * terminal = kitty<br>
 >   > * gui filemanager = thunar<br>
 >   > * cli filemanager = vifm<br>
 >   > * mediaplayer = mpv<br>
 >   > * volume control = pwvucontrol<br>
+<hr>
 
 ### Enjoy
 #### `^;^`
