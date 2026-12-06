@@ -68,19 +68,19 @@ sudo cp -f alsa-base.conf /etc/modprobe.d/
 ### Final steps
 
 > [!IMPORTANT]
-> <ins>After launching the Hypr-Void environment for the first time:</ins>
+> * <ins>After launching the Hypr-Void environment for the first time:</ins>
 >   > * Run `waypaper`, choose your wallpapers folder, and select the wallpaper you prefer.<br>
->   > Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
->   > Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
->   > Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
+>   > * Reload Hyprland instance (press `SUPER+R`) to dismiss warnings (no wal colors in cache).<br>
+>   > * Install your preferred apps and then run `userapps.sh` to integrate them into the config.<br>
+>   > *Uninstall unnecessary user-defined apps and then remove their configs (if you really don't need them).<br>
 > <br>
-> <b>Default applications:</b><br>
-> * browser = vivaldi<br>
-> * terminal = kitty<br>
-> * gui filemanager = thunar<br>
-> * cli filemanager = vifm<br>
-> * mediaplayer = mpv<br>
-> * volume control = pwvucontrol<br>
+> * <b>Default applications:</b>
+>   > * browser = vivaldi<br>
+>   > * terminal = kitty<br>
+>   > * gui filemanager = thunar<br>
+>   > * cli filemanager = vifm<br>
+>   > * mediaplayer = mpv<br>
+>   > * volume control = pwvucontrol<br>
 
 ### Enjoy
 #### `^;^`
