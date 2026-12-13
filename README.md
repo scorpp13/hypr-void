@@ -6,9 +6,9 @@
 
 # Hypr-Void environment
 
-A working configuration of Hyprland for Void Linux.
 * Config based on lua script language.
 * Dynamic desktop themes with pywal accent colors.
+* Automatic cleanup hook for old kernels (keeps 1 backup kernel).
 
 > [!NOTE]
 > * The Hypr-Void environment is designed for use with a clean installation of the Void Linux base system. It can also be used on an existing system.

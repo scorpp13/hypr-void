@@ -27,6 +27,7 @@ required_files=(
     .gtkrc-2.0
     .alias
     .vimrc
+    99-vkpurge
     gum
     issue
     necessary-packages
@@ -162,6 +163,9 @@ sudo cp -f issue /etc/issue
 
 # Install the working gum v1.7 binary to /usr/local/bin (overrides /usr/bin/gum without breaking xbps)
 sudo install -Dm755 gum /usr/local/bin/gum
+
+# Install post-install hook for automatically purging old kernels
+sudo install -Dm755 99-vkpurge /etc/kernel.d/post-install/99-vkpurge
 
 # pipx uses ~/.local/bin, but the newly copied .bashrc is not loaded
 # into the current installer process.

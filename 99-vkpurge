@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ -x /usr/bin/vkpurge ]; then
+    /usr/bin/vkpurge list | sort -V | head -n -1 | xargs -r /usr/bin/vkpurge rm
+fi
+
